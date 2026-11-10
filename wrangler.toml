@@ -1,0 +1,7 @@
+name = "meta-sites-edge"
+main = "cloudflare/worker.js"
+compatibility_date = "2026-11-09"
+
+# Replace the placeholder with the exact project Pages URL before deploying.
+[vars]
+GITHUB_PAGES_ORIGIN = "https://YOUR_GITHUB_USERNAME.github.io/Meta-Sites"
