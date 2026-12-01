@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 <p align="center">
   <img src="assets/brand/signal-mark.svg" alt="Meta Sites signal mark" width="72">
 </p>
