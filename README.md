@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Meta-Sites&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Meta-Sites banner" />
 # Meta-Sites
 > Meta Sites - a static HTML guide and website that makes the edit, upload, and publish handoff easy to understand, test, and repeat.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -18,6 +17,14 @@
 # Meta Sites
 
 **A static HTML guide and website that makes the edit → upload → publish handoff easy to understand, test, and repeat.**
+
+## Diagrams
+
+![The publishing chain](images/publishing-chain.png)
+
+![Site map](images/site-map.png)
+
+![Two ways to publish](images/publish-options.png)
 
 ## Why this exists
 
