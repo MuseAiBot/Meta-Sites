@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Meta-Sites, please cite it as below."
+type: software
+title: Meta-Sites
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Meta Sites - a static HTML guide and website that makes the edit, upload, and publish handoff easy to understand, test, and repeat."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Meta-Sites"
+url: "https://museaibot.github.io/Meta-Sites/"
+license: MIT
+keywords:
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
+  - museaicodes
+  - museaimeta

@@ -1,116 +1,28 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080a12">
-  <meta name="description" content="Meta Sites — a clear, static-file workflow for Muse AI web hosting with GitHub Pages and Google Sites.">
-  <meta property="og:title" content="Muse Ai Web Hosting">
-  <meta property="og:description" content="A page that stays what you published. Understand the Meta Sites handoff from edit to live page.">
-  <meta property="og:type" content="website">
-  <title>Muse Ai Web Hosting</title>
-  <link rel="icon" href="assets/brand/signal-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css">
-  <script src="assets/animated-background.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta-Sites — Muse AI</title>
+<style>
+body { margin:0; background:#0A0E1A; color:#e8e8e8; font-family:Arial, sans-serif; }
+.wrap { max-width:900px; margin:0 auto; padding:48px 20px; }
+h1 { color:#6d5efc; font-family:Georgia, serif; font-size:48px; margin:0 0 12px; }
+p.lede { font-size:20px; color:#c9c9d4; }
+a { color:#00e5ff; }
+.card { background:#141a2e; border:1px solid #6d5efc; border-radius:12px; padding:20px; margin-top:24px; }
+img.hero { width:100%; border-radius:10px; margin:16px 0; }
+</style>
 </head>
 <body>
-  <canvas class="signal-canvas" id="signal-canvas" aria-hidden="true"></canvas>
-  <div class="ambient ambient--violet" aria-hidden="true"></div>
-  <div class="ambient ambient--blue" aria-hidden="true"></div>
-  <div class="page-shell">
-    <header class="site-header">
-      <a class="brand" href="index.html" aria-label="Meta Sites home">
-        <img class="brand-symbol" src="assets/brand/signal-mark.svg" alt="">
-        <span class="brand-copy"><strong>Meta Sites</strong><small>MUSE AI WEB HOSTING</small></span>
-      </a>
-      <nav class="top-nav" aria-label="Primary navigation">
-        <a href="#the-chain">The chain</a>
-        <a href="#why-it-stays">Persistence</a>
-        <a href="pages/promo-gallery.html">Promo gallery <span aria-hidden="true">↗</span></a>
-        <a href="docs/06-deploy.html">Deploy guide <span aria-hidden="true">↗</span></a>
-        <a href="pages/cloudflare.html">Cloudflare <span aria-hidden="true">↗</span></a>
-        <a href="pages/support.html">Support <span aria-hidden="true">↗</span></a>
-        <a href="pages/community.html">Discord <span aria-hidden="true">↗</span></a>
-      </nav>
-      <a class="header-chip" href="examples/setup-checklist.html"><span class="pulse-dot"></span> HTML checklist</a>
-    </header><div class="signal-marquee" role="region" aria-label="Scrolling header message: static files, big energy; Muse edits, Git-FED uploads; refresh-proof by design; dark mode, full signal; cloud edge, same HTML; tiny gremlin, huge mug."><div class="signal-marquee__track" aria-hidden="true"><div class="marquee-group"><span class="marquee-item">STATIC FILES / BIG ENERGY</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">MUSE EDITS / GIT-FED UPLOADS</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">REFRESH-PROOF BY DESIGN</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">DARK MODE / FULL SIGNAL</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">CLOUD EDGE / SAME HTML</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">TINY GREMLIN / HUGE MUG</span><span class="marquee-separator" aria-hidden="true">✦</span></div><div class="marquee-group marquee-group--duplicate"><span class="marquee-item">STATIC FILES / BIG ENERGY</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">MUSE EDITS / GIT-FED UPLOADS</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">REFRESH-PROOF BY DESIGN</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">DARK MODE / FULL SIGNAL</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">CLOUD EDGE / SAME HTML</span><span class="marquee-separator" aria-hidden="true">✦</span><span class="marquee-item">TINY GREMLIN / HUGE MUG</span><span class="marquee-separator" aria-hidden="true">✦</span></div></div></div>
-
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> A static-file handoff, made clear — with a little gremlin energy</p>
-          <h1 id="hero-title">Your words<br>survive the <span>refresh.</span></h1>
-          <p class="hero-lede">Meta Sites keeps the content in the page itself. Muse edits the file. Git-FED uploads it. GitHub Pages serves the exact version you published.</p>
-          <div class="hero-actions">
-            <a class="button button--primary" href="#the-chain">Follow the signal <span aria-hidden="true">↓</span></a>
-            <a class="button button--quiet" href="docs/03-persistence.html">How persistence works <span aria-hidden="true">↗</span></a><a class="button button--outline" href="pages/support.html">Support Git-FED <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-footnote"><span class="footnote-icon" aria-hidden="true">✳</span> Static between edits. Persistent after refresh.</div>
-        </div>
-        <div class="hero-visual" aria-label="Diagram showing the Meta Sites publishing chain">
-          <div class="orbit orbit--outer"></div>
-          <div class="orbit orbit--inner"></div>
-          <div class="orbit-core"><div class="core-glow"></div><div class="core-glyph">M<span>·</span></div><small>THE PAGE FILE</small></div>
-          <div class="orbit-node node--top"><span class="node-icon">G</span><span><b>Google Sites</b><small>points to the page</small></span></div>
-          <div class="orbit-node node--right"><span class="node-icon node-icon--cyan">P</span><span><b>GitHub Pages</b><small>serves the file</small></span></div>
-          <div class="orbit-node node--bottom"><span class="node-icon node-icon--violet">M</span><span><b>Muse</b><small>edits the HTML</small></span></div>
-          <div class="orbit-node node--left"><span class="node-icon node-icon--pink">F</span><span><b>Git-FED</b><small>uploads the update</small></span></div>
-          <div class="visual-caption"><span class="caption-bar"></span> ONE FILE · ONE PUBLISHED VERSION</div>
-        </div>
-      </section>
-
-      <section class="promo-section" id="promo-art" aria-labelledby="promo-title"><div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> Tiny gremlin, big deployment energy</p><h2 id="promo-title">A little less serious.<br><span>Still refresh-proof.</span></h2></div><a class="text-link" href="pages/promo-gallery.html">Open the whole promo gallery <span aria-hidden="true">↗</span></a></div><div class="promo-grid"><a class="promo-card promo-card--wide" href="pages/promo-refresh.html"><img src="assets/promos/01-refresh-ritual-banner.webp" alt="The violet signal gremlin riding a glowing refresh loop while the HTML page stays safe"><span class="promo-card-copy"><small>01 / THE REFRESH RITUAL</small><b>Round and round. The file still stays put.</b><i>Open the mini page ↗</i></span></a><a class="promo-card" href="pages/promo-handoff.html"><img src="assets/promos/02-html-handoff.webp" alt="A tiny gremlin courier rushing an HTML file through a glowing passage"><span class="promo-card-copy"><small>02 / FILE DELIVERY</small><b>Fast little file courier.</b><i>Open the mini page ↗</i></span></a><a class="promo-card" href="pages/promo-edge.html"><img src="assets/promos/03-cloud-edge-rescue.webp" alt="The mascot surfing a glowing cloud-route across a dark edge network"><span class="promo-card-copy"><small>03 / EDGE ROUTE</small><b>Surf the signal, not the mystery.</b><i>Open the mini page ↗</i></span></a><a class="promo-card" href="pages/promo-coffee.html"><img src="assets/promos/04-coffee-support.webp" alt="The sleepy mascot beside an oversized coffee mug and tiny star tip jar"><span class="promo-card-copy"><small>04 / SUPPORT</small><b>One tiny tip. One enormous mug.</b><i>Open the mini page ↗</i></span></a><a class="promo-card promo-card--gif" href="pages/promo-gallery.html"><img src="assets/promos/meta-gremlin-loop.gif" alt="The violet mascot gently bobs in a seamless loop"><span class="promo-card-copy"><small>LOOPING GIF</small><b>Gremlin in motion.</b><i>Open the gallery ↗</i></span></a></div></section>
-      <section class="chain-section section-space" id="the-chain" aria-labelledby="chain-title">
-        <div class="section-heading">
-          <div><p class="eyebrow"><span class="eyebrow-line"></span> The handoff</p><h2 id="chain-title">A simple chain.<br><span>No mystery storage.</span></h2></div>
-          <p class="section-aside">Each step has one job. The published HTML is the source of the text visitors see.</p>
-        </div>
-        <div class="chain-track">
-          <article class="chain-step"><div class="step-top"><span class="step-index">01</span><span class="step-glyph">↗</span></div><h3>Google Sites links</h3><p>It points visitors to the GitHub Pages URL or embeds that published page.</p><span class="step-tag">ENTRY POINT</span></article>
-          <div class="chain-connector" aria-hidden="true"><span></span></div>
-          <article class="chain-step"><div class="step-top"><span class="step-index">02</span><span class="step-glyph">⇢</span></div><h3>Git-FED sends</h3><p>The current HTML and any requested text or images are sent to Muse for the edit.</p><span class="step-tag">HANDOFF IN</span></article>
-          <div class="chain-connector" aria-hidden="true"><span></span></div>
-          <article class="chain-step"><div class="step-top"><span class="step-index">03</span><span class="step-glyph">✎</span></div><h3>Muse edits</h3><p>The requested changes are made in the supplied page files, then handed back.</p><span class="step-tag">FILE EDIT</span></article>
-          <div class="chain-connector" aria-hidden="true"><span></span></div>
-          <article class="chain-step"><div class="step-top"><span class="step-index">04</span><span class="step-glyph">↑</span></div><h3>Git-FED uploads</h3><p>Git-FED uploads the returned version. GitHub Pages publishes that version.</p><span class="step-tag">LIVE VERSION</span></article>
-        </div>
-      </section>
-
-      <section class="persistence-section section-space" id="why-it-stays" aria-labelledby="persistence-title">
-        <div class="persistence-copy"><p class="eyebrow"><span class="eyebrow-line"></span> The important distinction</p><h2 id="persistence-title">Refresh reloads<br><span>the same file.</span></h2><p>The page is not a live conversation or a database. Its text stays because the text is part of the published page. A refresh asks the same host for the same file again.</p><a class="text-link" href="docs/03-persistence.html">Read the persistence note <span aria-hidden="true">↗</span></a></div>
-        <div class="file-card"><div class="file-card-head"><span class="file-dot"></span><span class="file-dot"></span><span class="file-dot"></span><span class="file-name">index.html</span><span class="file-state">PUBLISHED</span></div><div class="code-lines" aria-label="Illustration of text stored directly in an HTML file"><div><i>01</i><code><em>&lt;main&gt;</em></code></div><div><i>02</i><code>&nbsp;&nbsp;<b>Your text is part of this page.</b></code></div><div><i>03</i><code>&nbsp;&nbsp;<span>Refresh → reload this same file</span></code></div><div><i>04</i><code><em>&lt;/main&gt;</em></code></div></div><div class="file-card-foot"><span><span class="tiny-check">✓</span> CONTENT LIVES IN THE PUBLISHED FILE</span><span>STATIC · PERSISTENT</span></div></div>
-      </section>
-
-      <section class="clarity-section section-space" aria-label="Key distinctions">
-        <article class="clarity-card clarity-card--large"><span class="card-kicker">01 / HOSTING</span><h3>Google Sites is the doorway.<br><span>Pages is the page host.</span></h3><p>Google Sites alone reloads its own published copy. For the Muse-edited text to appear on refresh, visitors must reach the host serving the edited file: GitHub Pages.</p><a href="docs/04-google-sites-vs-pages.html" class="text-link">Understand the difference <span aria-hidden="true">↗</span></a><div class="doorway-art" aria-hidden="true"><div class="doorway-frame"><div class="doorway-screen"></div><div class="doorway-beam"></div></div></div></article>
-        <article class="clarity-card clarity-card--small"><span class="card-kicker">02 / SETTINGS</span><div class="settings-symbol" aria-hidden="true"><span></span><span></span><span></span></div><h3>MSP is settings,<br>not storage.</h3><p>Museport is the settings connector. The refresh question belongs to the storage and hosting track.</p><a href="docs/05-msp-vs-storage.html" class="text-link">Separate the two <span aria-hidden="true">↗</span></a></article>
-      </section>
-
-      <section class="docs-section section-space" aria-labelledby="docs-title">
-        <div class="section-heading section-heading--docs"><div><p class="eyebrow"><span class="eyebrow-line"></span> Field notes</p><h2 id="docs-title">Everything in its<br><span>right place.</span></h2></div><a class="text-link" href="pages/file-tree.html">See the complete file tree <span aria-hidden="true">↗</span></a></div>
-        <div class="docs-grid">
-          <a class="doc-link" href="docs/01-the-chain.html"><span class="doc-num">01</span><span><b>The chain</b><small>Who hands what to whom</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link" href="docs/02-edit-flow.html"><span class="doc-num">02</span><span><b>Edit flow</b><small>From request to returned file</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link" href="docs/03-persistence.html"><span class="doc-num">03</span><span><b>Persistence</b><small>Why refresh keeps the text</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link" href="docs/04-google-sites-vs-pages.html"><span class="doc-num">04</span><span><b>Google Sites vs Pages</b><small>Two hosts, different copies</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link" href="docs/05-msp-vs-storage.html"><span class="doc-num">05</span><span><b>MSP vs storage</b><small>Settings are not persistence</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link" href="docs/06-deploy.html"><span class="doc-num">06</span><span><b>Deploy</b><small>Git-FED's upload checklist</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link" href="docs/07-troubleshooting.html"><span class="doc-num">07</span><span><b>Troubleshooting</b><small>When the live page looks old</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link" href="docs/08-google-sites-steps.html"><span class="doc-num">08</span><span><b>Google Sites steps</b><small>Insert the Pages URL</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link doc-link--example" href="examples/reddit-page.html"><span class="doc-num">EX</span><span><b>Reddit-page example</b><small>A static-page pattern</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link doc-link--example" href="examples/setup-checklist.html"><span class="doc-num">GO</span><span><b>Setup checklist</b><small>From repo to refresh check</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link" href="docs/09-cloudflare-routing.html"><span class="doc-num">09</span><span><b>Cloudflare routing</b><small>Worker proxy or Pages host</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link" href="docs/10-payments-age-gate.html"><span class="doc-num">10</span><span><b>Age gate &amp; payments</b><small>Provider embeds and return routes</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link doc-link--example" href="pages/community.html"><span class="doc-num">HQ</span><span><b>Discord community</b><small>Open the widget HTML page</small></span><span class="doc-arrow">↗</span></a>
-          <a class="doc-link doc-link--example" href="pages/promo-gallery.html"><span class="doc-num">ART</span><span><b>Promo gallery</b><small>Images, logo and looping GIF</small></span><span class="doc-arrow">↗</span></a>
-        </div>
-      </section>
-
-      <section class="closing-note"><div class="closing-orb" aria-hidden="true"><span></span></div><div><p class="eyebrow"><span class="eyebrow-line"></span> One rule to remember</p><h2>Muse edits the file.<br><span>Git-FED publishes it.</span></h2><p>After every upload, open the live Pages URL, confirm the text, then refresh and confirm again.</p></div><a class="button button--outline" href="examples/setup-checklist.html">Open the checklist <span aria-hidden="true">↗</span></a></section>
-    </main>
-    <footer class="ecosystem-footer" aria-label="FED-OS links and contact information"><div class="ecosystem-footer__top"><a class="ecosystem-footer__brand" href="index.html"><img src="assets/brand/signal-mark.svg" alt="" width="28" height="28"><span><strong>FED-OS</strong><small>KEEP THE SIGNAL MOVING</small></span></a><p class="ecosystem-footer__tagline">One ecosystem. Many useful doors.<span class="ecosystem-footer__pulse" aria-hidden="true"></span></p></div><div class="ecosystem-footer__grid"><section class="ecosystem-footer__group" aria-labelledby="footer-ecosystem"><h2 id="footer-ecosystem">Ecosystem <span>Explore</span></h2><div class="ecosystem-footer__links"><a href="https://www.fedpromptly.org" target="_blank" rel="noopener noreferrer">FED-OS</a><a href="https://www.fedpromptly.com/aid" target="_blank" rel="noopener noreferrer">Member</a><a href="https://www.jabburr.com/fed-os" target="_blank" rel="noopener noreferrer">Store</a><a href="https://whop.com/fedpromptly/" target="_blank" rel="noopener noreferrer">Whop</a></div></section><section class="ecosystem-footer__group" aria-labelledby="footer-contact"><h2 id="footer-contact">Contact <span>Reach us</span></h2><div class="ecosystem-footer__links"><a href="mailto:contact@fedpromptly.com">General</a><a href="mailto:support@fedpromptly.com">Support</a><a href="mailto:business@fedpromptly.com">Business</a></div></section><section class="ecosystem-footer__group" aria-labelledby="footer-media"><h2 id="footer-media">Support &amp; media <span>Follow along</span></h2><div class="ecosystem-footer__links"><a href="https://www.patreon.com/c/FEDpromptly" target="_blank" rel="noopener noreferrer">Supporters</a><a href="https://buymeacoffee.com/fedpromptly" target="_blank" rel="noopener noreferrer">Tips</a><a href="https://substack.com/@fedpromptly" target="_blank" rel="noopener noreferrer">Articles</a><a href="https://fedpromptly.wordpress.com/" target="_blank" rel="noopener noreferrer">Blog</a><a href="https://gitfed.substack.com/" target="_blank" rel="noopener noreferrer">GitFed</a></div></section><section class="ecosystem-footer__group" aria-labelledby="footer-community"><h2 id="footer-community">Community <span>Find us</span></h2><div class="ecosystem-footer__links"><a href="https://discord.gg/Jm4XStx4Pf" target="_blank" rel="noopener noreferrer">Developers</a><a href="https://bsky.app/profile/fed-os.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a><a href="https://x.com/Fedpromptly" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.deviantart.com/fedpromptly" target="_blank" rel="noopener noreferrer">Artwork</a><a class="ecosystem-footer__restricted" href="pages/private-communities.html">Private 18+</a></div></section></div><div class="ecosystem-footer__bottom"><span>Meta Sites · Static between edits. Yours after publish.</span><nav aria-label="Footer links"><a href="pages/privacy.html">Privacy note</a><a href="pages/about.html">About</a></nav></div></footer>
-  </div>
-  <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false" aria-label="Pause background animation"><span class="motion-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">Pause motion</span></button>
-  <noscript><p class="noscript-note">The animated background needs JavaScript. The guide itself works without it.</p></noscript>
+<div class="wrap">
+<h1>Meta-Sites</h1>
+<img class="hero" src="assets/hero.svg" alt="Meta-Sites">
+<p class="lede">Meta Sites - a static HTML guide and website that makes the edit, upload, and publish handoff easy to understand, test, and repeat.</p>
+<div class="card">
+<p><a href="https://github.com/MuseAiBot/Meta-Sites">View the repo on GitHub</a></p>
+<p>Muse AI project by MuseAiBot.</p>
+</div>
+</div>
 </body>
 </html>
